@@ -171,9 +171,9 @@ func TestValidate(t *testing.T) {
 			name:    "unsupported engine service type",
 			fixture: replicaSetFixture,
 			mutate: component(common.ComponentEngine, func(c *corev1alpha1.ComponentSpec) {
-				c.Service = &corev1alpha1.Service{ServiceType: corev1.ServiceTypeExternalName}
+				c.Service = &corev1alpha1.Service{Type: corev1.ServiceTypeExternalName}
 			}),
-			want: []string{"spec.components[engine].service.serviceType"},
+			want: []string{"spec.components[engine].service.type"},
 		},
 		{
 			name:    "engine version outside the catalog",
@@ -193,7 +193,7 @@ func TestValidate(t *testing.T) {
 			name:    "engine service in a sharded cluster",
 			fixture: shardedFixture,
 			mutate: component(common.ComponentEngine, func(c *corev1alpha1.ComponentSpec) {
-				c.Service = &corev1alpha1.Service{ServiceType: corev1.ServiceTypeLoadBalancer}
+				c.Service = &corev1alpha1.Service{Type: corev1.ServiceTypeLoadBalancer}
 			}),
 			want: []string{"spec.components[engine].service"},
 		},
@@ -201,9 +201,9 @@ func TestValidate(t *testing.T) {
 			name:    "unsupported proxy service type",
 			fixture: shardedFixture,
 			mutate: component(common.ComponentProxy, func(c *corev1alpha1.ComponentSpec) {
-				c.Service = &corev1alpha1.Service{ServiceType: corev1.ServiceTypeExternalName}
+				c.Service = &corev1alpha1.Service{Type: corev1.ServiceTypeExternalName}
 			}),
-			want: []string{"spec.components[proxy].service.serviceType"},
+			want: []string{"spec.components[proxy].service.type"},
 		},
 		{
 			name:    "sharded cluster without a proxy",
