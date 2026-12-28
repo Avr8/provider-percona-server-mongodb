@@ -9,9 +9,9 @@ require (
 	github.com/cert-manager/cert-manager v1.21.3
 	github.com/hashicorp/go-version v1.9.0
 	github.com/openeverest/monitoring-pmm/api v0.0.0-20261110082751-22ff528eb0dc
-	github.com/openeverest/openeverest/api/v2 v2.0.0-20261227225651-83795954902d
-	github.com/openeverest/openeverest/backupstorageclasses/v2 v2.0.0-20261227225651-83795954902d
-	github.com/openeverest/openeverest/provider-runtime/v2 v2.0.0-20261227225651-83795954902d
+	github.com/openeverest/openeverest/api/v2 v2.0.0-20261228094446-e747f7ce3a40
+	github.com/openeverest/openeverest/backupstorageclasses/v2 v2.0.0-20261228094446-e747f7ce3a40
+	github.com/openeverest/openeverest/provider-runtime/v2 v2.0.0-20261228094446-e747f7ce3a40
 	github.com/percona/percona-backup-mongodb v1.8.1-0.20261014170341-e7f0a0f3210a
 	github.com/percona/percona-server-mongodb-operator v1.24.0
 	github.com/stretchr/testify v1.12.1
@@ -227,7 +227,7 @@ require (
 	github.com/nunnatsa/ginkgolinter v0.24.0 // indirect
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
-	github.com/openeverest/openeverest/provider-sdk/v2 v2.0.0-20261227225651-83795954902d // indirect
+	github.com/openeverest/openeverest/provider-sdk/v2 v2.0.0-20261228094446-e747f7ce3a40 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/pierrec/lz4 v2.6.1+incompatible // indirect
 	github.com/pkg/errors v0.9.1 // indirect
@@ -305,6 +305,7 @@ require (
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4 // indirect
 	golang.org/x/exp/typeparams v0.0.0-20260811152304-ee035b5b010f // indirect
+	golang.org/x/image v0.49.0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
